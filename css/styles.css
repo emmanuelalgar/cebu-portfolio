@@ -1,17 +1,17 @@
 :root {
-  --navy-950: #030617;
-  --navy-900: #070f2b;
-  --navy-850: #0a1538;
-  --navy-800: #0d1b4a;
-  --navy-700: #14286b;
-  --navy-600: #2a4bb0;
+  --navy-950: #01030c;
+  --navy-900: #030818;
+  --navy-850: #050d24;
+  --navy-800: #071033;
+  --navy-700: #0c1c52;
+  --navy-600: #1c378f;
   --gold: #7fb8ff;
   --gold-soft: #bcd9ff;
   --ivory: #eaf0ff;
   --ivory-dim: #c5d0f0;
   --slate: #8fa3d6;
   --line: rgba(127, 184, 255, 0.25);
-  --glass: rgba(7, 15, 43, 0.7);
+  --glass: rgba(3, 8, 24, 0.72);
   --shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
   --radius: 18px;
   --max: 1120px;
@@ -77,7 +77,7 @@ a:hover {
   pointer-events: none;
   z-index: 0;
   background:
-    radial-gradient(900px 500px at 10% -10%, rgba(42, 75, 176, 0.45), transparent 55%),
+    radial-gradient(900px 500px at 10% -10%, rgba(28, 52, 140, 0.45), transparent 55%),
     radial-gradient(700px 400px at 100% 0%, rgba(127, 184, 255, 0.12), transparent 50%),
     linear-gradient(180deg, var(--navy-900), var(--navy-950));
 }
@@ -286,7 +286,7 @@ h2 {
   padding: 28px;
   background:
     radial-gradient(circle at 70% 20%, rgba(127, 184, 255, 0.18), transparent 40%),
-    linear-gradient(180deg, transparent 20%, rgba(3, 6, 23, 0.9));
+    linear-gradient(180deg, transparent 20%, rgba(1, 3, 12, 0.9));
 }
 
 .portrait-fallback p {
@@ -322,7 +322,7 @@ h2 {
 }
 
 .card {
-  background: rgba(13, 27, 74, 0.45);
+  background: rgba(7, 16, 51, 0.45);
   border: 1px solid rgba(158, 179, 204, 0.12);
   padding: 24px;
   border-radius: 4px;
@@ -344,7 +344,7 @@ h2 {
   display: grid;
   grid-template-columns: 280px 1fr;
   border: 1px solid var(--line);
-  background: rgba(7, 15, 43, 0.65);
+  background: rgba(3, 8, 24, 0.65);
 }
 
 .resume-side {
@@ -443,7 +443,7 @@ h2 {
   right: 0;
   bottom: 0;
   padding: 12px 14px;
-  background: linear-gradient(transparent, rgba(3, 6, 23, 0.92));
+  background: linear-gradient(transparent, rgba(1, 3, 12, 0.92));
   font-size: 0.78rem;
   color: var(--ivory);
 }
@@ -465,7 +465,7 @@ h2 {
 .lightbox {
   position: fixed;
   inset: 0;
-  background: rgba(3, 6, 23, 0.92);
+  background: rgba(1, 3, 12, 0.92);
   display: none;
   place-items: center;
   z-index: 80;
@@ -563,7 +563,6 @@ h2 {
 }
 
 /* ===================== SPACE THEME ===================== */
-#stars { position: fixed; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none; }
 
 .bg-grid::after { display: none; }
 .bg-grid::before {
@@ -571,7 +570,7 @@ h2 {
   position: absolute;
   inset: -20%;
   background:
-    radial-gradient(40% 35% at 25% 30%, rgba(42, 75, 176, 0.35), transparent 70%),
+    radial-gradient(40% 35% at 25% 30%, rgba(28, 52, 140, 0.35), transparent 70%),
     radial-gradient(35% 30% at 75% 65%, rgba(139, 124, 255, 0.22), transparent 70%);
   filter: blur(40px);
   animation: nebula 30s ease-in-out infinite alternate;
@@ -644,7 +643,7 @@ h2 { font-size: clamp(1.5rem, 2.4vw, 2.1rem); letter-spacing: -0.01em; }
   cursor: zoom-in;
   border: 1px solid var(--line);
   border-radius: 16px;
-  background: rgba(13, 27, 74, 0.55);
+  background: rgba(7, 16, 51, 0.55);
   transition: transform 0.4s, box-shadow 0.4s, border-color 0.4s;
 }
 .cert-frame:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: 0 14px 44px rgba(127, 184, 255, 0.28); }
@@ -662,40 +661,15 @@ h2 { font-size: clamp(1.5rem, 2.4vw, 2.1rem); letter-spacing: -0.01em; }
 .cert figcaption { padding: 14px 4px 0; }
 .cert figcaption h3 { margin: 4px 0 0; font-size: 1.15rem; }
 
-/* ===================== DEEP SPACE OBJECTS (drawn by js/main.js) ===================== */
-body { position: relative; }
-.space { position: absolute; inset: 0; overflow: hidden; z-index: 0; pointer-events: none; }
-.obj { position: absolute; will-change: transform; }
-
-.planet { position: relative; aspect-ratio: 1; animation: float 10s ease-in-out infinite; }
-.planet.gas   { width: clamp(90px, 12vw, 190px); }
-.planet.ocean { width: clamp(80px, 10vw, 160px); animation-duration: 12s; }
-.planet.rust  { width: clamp(50px, 6vw, 95px);  animation-duration: 8s; }
-.planet.moon  { width: clamp(40px, 5vw, 76px);  animation-duration: 13s; }
-.planet canvas, .blackhole canvas { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); display: block; }
-
-.blackhole { --bh: clamp(220px, 30vw, 440px); position: relative; width: var(--bh); aspect-ratio: 1; transform: rotate(-18deg); }
-.blackhole span { display: none; }
-
-.asteroid { position: absolute; left: 0; width: var(--s); height: var(--s); animation: drift var(--d) linear var(--delay) infinite; }
-.asteroid canvas { display: block; width: 100%; height: 100%; }
-@keyframes drift {
-  from { transform: translateX(-8vw) rotate(0deg); }
-  to   { transform: translateX(108vw) rotate(360deg); }
-}
-
-@media (max-width: 700px) { .obj { opacity: 0.55; } }
 
 @media print {
   .reveal, .hero > div > * { opacity: 1; transform: none; animation: none; }
   .bar > span { transform: none; }
-  #stars, .space { display: none; }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .reveal, .hero > div > * { opacity: 1; transform: none; }
   .bar > span { transform: none; }
-  .asteroid { display: none; }
 }
 
 /* ===================== REFERENCE-STYLE HEADER + HERO ===================== */
@@ -712,7 +686,7 @@ body { position: relative; }
   position: absolute;
   left: -12%; top: 0;
   width: 560px; height: 460px;
-  background: radial-gradient(closest-side, rgba(42, 75, 176, 0.4), transparent);
+  background: radial-gradient(closest-side, rgba(28, 52, 140, 0.4), transparent);
   z-index: -1;
   pointer-events: none;
 }
@@ -737,7 +711,7 @@ body { position: relative; }
   display: grid; place-items: center;
   border-radius: 50%;
   border: 1px solid var(--line);
-  background: rgba(13, 27, 74, 0.5);
+  background: rgba(7, 16, 51, 0.5);
   color: var(--ivory-dim);
   transition: transform 0.25s, color 0.25s, border-color 0.25s, box-shadow 0.25s;
 }
@@ -751,7 +725,7 @@ body { position: relative; }
   padding: 18px 6px;
   border: 1px solid var(--line);
   border-radius: 14px;
-  background: rgba(13, 27, 74, 0.5);
+  background: rgba(7, 16, 51, 0.5);
   backdrop-filter: blur(8px);
 }
 .stat { padding: 0 20px; border-left: 1px solid var(--line); font-size: 0.85rem; color: var(--ivory-dim); }
@@ -764,7 +738,7 @@ body { position: relative; }
   position: absolute;
   inset: -7%;
   border-radius: 50%;
-  background: radial-gradient(circle at 30% 25%, rgba(42, 75, 176, 0.55), rgba(13, 27, 74, 0.25) 60%, transparent 72%);
+  background: radial-gradient(circle at 30% 25%, rgba(28, 52, 140, 0.55), rgba(7, 16, 51, 0.25) 60%, transparent 72%);
 }
 .portrait-wrap .portrait-card { width: 86%; max-width: none; aspect-ratio: 1; border-radius: 50%; border: 2px solid rgba(127, 184, 255, 0.5); }
 .portrait-card img { object-position: 70% 35%; }
@@ -791,3 +765,73 @@ body { position: relative; }
 @media (max-width: 560px) {
   .stat { padding: 0 12px; }
 }
+
+/* ===================== PORTRAIT FIX: centered, bigger, rings move together ===================== */
+.portrait-wrap {
+  width: min(100%, 540px);
+  animation: float 7s ease-in-out infinite;      /* rings + photo float as one */
+}
+.portrait-wrap::before { inset: -3%; }
+.orbit { inset: -1.5%; }
+.portrait-wrap .portrait-card {
+  width: 94%;
+  justify-self: center;                          /* cancels the old justify-self:end */
+  animation: none;
+}
+.portrait-card img {
+  object-position: 55% 30%;
+  transform: scale(1.22);                        /* zooms in so you fill the circle */
+  transform-origin: 55% 35%;
+}
+@media (max-width: 900px) {
+  .portrait-wrap { width: min(84vw, 380px); }
+}
+
+/* ===================== FULL-FIGURE PORTRAIT (like the reference) ===================== */
+.portrait-wrap {
+  display: block;
+  width: min(100%, 500px);
+  aspect-ratio: 5 / 6;                 /* taller than wide: head rises above the circle */
+}
+.portrait-wrap::before {               /* the big circle sits at the bottom */
+  inset: auto;
+  left: 0; bottom: 0;
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(127, 184, 255, 0.28);
+  background: radial-gradient(circle at 35% 28%, rgba(38, 72, 165, 0.65), rgba(10, 22, 72, 0.45) 62%, rgba(7, 16, 51, 0.2));
+  box-shadow: 0 0 80px rgba(28, 52, 140, 0.35);
+}
+.orbit { inset: auto; left: -2.5%; bottom: -2.5%; width: 105%; aspect-ratio: 1; }
+.portrait-wrap .portrait-card { display: contents; }
+.portrait-wrap #portrait {
+  position: absolute;
+  left: 50%; bottom: 0;
+  transform: translateX(-50%);
+  height: 100%; width: auto; max-width: none; min-height: 0;
+  object-fit: contain; object-position: center bottom;
+  z-index: 2;
+  filter: drop-shadow(0 14px 30px rgba(0, 0, 0, 0.55));
+  -webkit-mask-image: linear-gradient(to bottom, #000 86%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 86%, transparent 100%);
+}
+@media (max-width: 900px) {
+  .portrait-wrap { width: min(86vw, 400px); }
+}
+
+/* ===================== BIGGER PORTRAIT ===================== */
+body { overflow-x: clip; }
+@media (min-width: 901px) {
+  .hero { grid-template-columns: 0.95fr 1.05fr; }
+  .portrait-wrap { width: min(112%, 600px); }
+}
+@media (min-width: 1200px) {
+  .portrait-wrap { width: 660px; margin-right: -60px; }   /* grows past the page edge a little */
+}
+@media (max-width: 900px) {
+  .portrait-wrap { width: min(92vw, 460px); }
+}
+
+/* Orbit ring/planet around the portrait removed */
+.orbit { display: none; }
