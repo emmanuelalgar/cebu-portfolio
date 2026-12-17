@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Emmanuel Algar | Cebu Educational Tour Portfolio</title>
+  <meta name="description" content="Formal academic portfolio of Emmanuel Algar, documenting curriculum vitae, skills, projects, and the 2026 Cebu industry educational tour." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <div class="space" aria-hidden="true">
+    <!-- worlds -->
+    <div class="obj" data-speed="0.10" style="top:4%;right:-5%"><div class="planet ocean"></div></div>
+    <div class="obj" data-speed="0.14" style="top:36%;left:-5%"><div class="planet gas"></div></div>
+    <div class="obj" data-speed="0.18" style="top:52%;right:3%"><div class="planet rust"></div></div>
+    <div class="obj" data-speed="0.08" style="top:70%;left:4%"><div class="planet moon"></div></div>
+    <!-- black holes -->
+    <div class="obj" data-speed="0.06" style="top:19%;right:-9%">
+      <div class="blackhole"><span class="glow"></span><span class="lens"></span><span class="core"></span><span class="disk"></span></div>
+    </div>
+    <div class="obj" data-speed="0.05" style="top:84%;left:-10%">
+      <div class="blackhole" style="--bh:260px"><span class="glow"></span><span class="lens"></span><span class="core"></span><span class="disk"></span></div>
+    </div>
+    <!-- asteroids -->
+    <i class="asteroid" style="top:9%;--s:16px;--d:80s;--delay:-10s"></i>
+    <i class="asteroid" style="top:15%;--s:10px;--d:55s;--delay:-40s"></i>
+    <i class="asteroid" style="top:31%;--s:22px;--d:95s;--delay:-60s"></i>
+    <i class="asteroid" style="top:44%;--s:12px;--d:60s;--delay:-5s"></i>
+    <i class="asteroid" style="top:58%;--s:18px;--d:85s;--delay:-30s"></i>
+    <i class="asteroid" style="top:66%;--s:9px;--d:50s;--delay:-22s"></i>
+    <i class="asteroid" style="top:77%;--s:20px;--d:100s;--delay:-70s"></i>
+    <i class="asteroid" style="top:90%;--s:14px;--d:65s;--delay:-45s"></i>
+  </div>
+
+  <header class="site-header">
+    <div class="nav-wrap">
+      <a class="brand" href="#home">
+        <span class="monogram">EA</span>
+        <span class="brand-text">
+          <strong>Emmanuel Algar</strong>
+          <span>Educational Tour Portfolio</span>
+        </span>
+      </a>
+      <button class="menu-btn" id="menu-btn" type="button" aria-label="Open menu">Menu</button>
+      <nav class="nav" id="nav">
+        <a href="#home">Home</a>
+        <a href="#resume">Résumé</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#certificates">Certificates</a>
+        <a href="#tour">Cebu Tour</a>
+        <a href="#gallery">Photographs</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" id="home">
+      <div>
+        <p class="kicker">Cebu, Philippines · Industry Immersion 2026</p>
+        <h1>A formal record of study, practice, and professional observation.</h1>
+        <p class="lede">
+          This website presents my curriculum vitae, technical competencies, academic projects, and a documented account of the educational tour conducted in Cebu. The itinerary comprised five technology organizations
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#tour">Read the tour report</a>
+          <a class="btn ghost" href="#resume">View résumé</a>
+        </div>
+      </div>
+      <aside class="portrait-card" aria-label="Portrait">
+        <img id="portrait" alt="Formal portrait of Emmanuel Algar" hidden />
+        <div class="portrait-fallback" id="portrait-fallback">
+          <p class="kicker">Student profile</p>
+          <h2>Emmanuel Algar</h2>
+          
+        </div>
+      </aside>
+    </section>
+
+    <section class="section" id="resume">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Curriculum vitae</p>
+          <h2>Résumé</h2>
+          <p class="muted">Prepared for academic submission following the Cebu educational tour. Contact details may be updated upon request.</p>
+        </div>
+
+        <article class="resume">
+          <aside class="resume-side">
+            <div class="resume-block">
+              <h3>Personal</h3>
+              <p><strong>Emmanuel Algar</strong></p>
+              <p class="muted">Information Technology student<br />Philippines</p>
+            </div>
+            <div class="resume-block">
+              <h3>Objective</h3>
+              <p class="muted">To apply classroom instruction in software development, systems, and professional practice through industry observation, disciplined project work, and continued technical study.</p>
+            </div>
+            <div class="resume-block">
+              <h3>Languages</h3>
+              <p class="muted">English<br />Filipino</p>
+            </div>
+            <div class="resume-block">
+              <h3>Interests</h3>
+              <p class="muted">Software engineering, mobile applications, industry systems, and scientific literacy.</p>
+            </div>
+          </aside>
+          <div class="resume-main">
+            <div class="resume-block">
+              <h3>Professional summary</h3>
+              <p>I am an undergraduate student of Information Technology with practical experience in web and mobile application development. My recent academic work includes Firebase-backed applications, a tutoring platform prototype, and this formal portfolio documenting a structured industry tour in Cebu. I value clear documentation, professional conduct, and technologies that serve real organizations.</p>
+            </div>
+            <div class="resume-block">
+              <h3>Education</h3>
+              <p><strong>Bachelor’s degree program in Information Technology</strong></p>
+              <p class="muted">Ongoing undergraduate studies, with coursework in programming, databases, web systems, and professional development. The Cebu educational tour formed part of the academic requirement for industry exposure.</p>
+            </div>
+            <div class="resume-block">
+              <h3>Industry exposure</h3>
+              <p><strong>Cebu Educational Tour, 2026</strong></p>
+              <ul>
+                <li>Observed virtual-tour production and 360° visualization at Mata Technologies Inc.</li>
+                <li>Studied entrepreneur-focused software development and technical support at Mariosoft Solutions.</li>
+                <li>Reviewed industrial Internet of Things and applied artificial intelligence at Cubeworks.</li>
+                <li>Examined global product engineering practice at Sansan Global Development Center, Inc.</li>
+                <li>Inspected hands-on networking and cybersecurity training facilities at Rivan IT Cebu.</li>
+                <li>Attended science outreach programming at the PAGASA Visayas Planetarium.</li>
+              </ul>
+            </div>
+            <div class="resume-block">
+              <h3>Selected projects</h3>
+              <ul>
+                <li><strong>Cebu Tour Portfolio (this website).</strong> Formal, manually coded academic site prepared for Vercel deployment.</li>
+                <li><strong>Firebase CRUD application.</strong> Mobile/web records system using React Native and Firebase.</li>
+                <li><strong>TutorConnect.</strong> Academic prototype connecting learners with tutoring support.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Competencies</p>
+          <h2>Skills</h2>
+          <p class="muted">A concise statement of technical and professional abilities developed through coursework, independent practice, and the Cebu tour.</p>
+        </div>
+        <div class="grid-2">    
+          <div class="card">
+            <p class="meta">Technical</p>
+            <h3>Development</h3>
+            <div class="skill-row"><span>HTML / CSS / JavaScript</span><div class="bar"><span style="width:80%"></span></div></div>
+            <div class="skill-row"><span>React Native / Expo</span><div class="bar"><span style="width:78%"></span></div></div>
+            <div class="skill-row"><span>Firebase</span><div class="bar"><span style="width:74%"></span></div></div>
+            <div class="skill-row"><span>Java / Android</span><div class="bar"><span style="width:75%"></span></div></div>
+            <div class="skill-row"><span>Databases &amp; CRUD</span><div class="bar"><span style="width:80%"></span></div></div>
+          </div>
+          <div class="card">
+            <p class="meta">Professional</p>
+            <h3>Practice</h3>
+            <ul>
+              <li>Clear written documentation in a formal register</li>
+              <li>Observation of industry briefings and facility tours</li>
+              <li>Project organization and iterative problem-solving</li>
+              <li>Respect for workplace procedures and confidentiality</li>
+              <li>Willingness to learn specialized domains (IIoT, networking, product engineering)</li>
+            </ul>
+          </div>
+        </div>
+        <div class="grid-3" style="margin-top:20px">
+          <div class="card">
+            <p class="meta">From the tour</p>
+            <h3>Immersive media</h3>
+            <p class="muted">Understanding of 360° capture, virtual tours, and how digital twins of spaces support tourism, real estate, and education.</p>
+          </div>
+          <div class="card">
+            <p class="meta">From the tour</p>
+            <h3>Enterprise systems</h3>
+            <p class="muted">Appreciation of software that is customizable, maintainable, and supported after deployment for entrepreneurs and operations teams.</p>
+          </div>
+          <div class="card">
+            <p class="meta">From the tour</p>
+            <h3>Connected industry</h3>
+            <p class="muted">Introductory literacy in IoT gateways, operational dashboards, AI-assisted monitoring, and professional networking laboratories.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Academic work</p>
+          <h2>Projects</h2>
+          <p class="muted">Selected work that demonstrates the same discipline expected in a professional setting: defined purpose, working software, and a presentable record.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <p class="meta">2026 · Web</p>
+            <h3>Cebu Educational Tour Portfolio</h3>
+            <p class="muted">A manually coded academic website in a midnight-blue theme, prepared for deployment on Vercel. It records résumé, skills, projects, company visits, and tour photographs. This submission fulfills the post-tour portfolio requirement.</p>
+          </article>
+          <article class="card">
+            <p class="meta">Coursework · Mobile</p>
+            <h3>Firebase CRUD application</h3>
+            <p class="muted">A React Native application with Firebase services for creating, reading, updating, and deleting records. The project practiced authentication patterns, structured data, and interface consistency.</p>
+          </article>
+          <article class="card">
+            <p class="meta">Coursework · Application design</p>
+            <h3>TutorConnect</h3>
+            <p class="muted">A tutoring-support prototype intended to connect learners with academic assistance. The work emphasized user flow, practical features, and an interface suitable for student use.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="certificates">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Recognition</p>
+          <h2>Certificates</h2>
+          <p class="muted">Credentials earned through coursework, training, and seminars. Click a certificate to enlarge it.</p>
+        </div>
+        <div class="grid-3">
+          <figure class="cert">
+            <div class="cert-frame"><img src="assets/certificates/certificate-01.jpg" alt="Certificate 1" loading="lazy" onerror="this.parentElement.classList.add('missing')" /></div>
+            <figcaption><p class="meta">INSTITUTE OF ASEAN-EUROPEAN STUDIES · November 9, 2026,</p><h3>21st Ambassador’s
+Lecture Series on “75th Anniversary of Philippines-Netherlands Relations”</h3></figcaption>
+          </figure>
+          <figure class="cert">
+            <div class="cert-frame"><img src="assets/certificates/certificate-02.jpg" alt="Certificate 2" loading="lazy" onerror="this.parentElement.classList.add('missing')" /></div>
+            <figcaption><p class="meta">World Of Adventures Travels And Tours · November 27, 2026</p><h3>Educational Tour in Cebu</h3></figcaption>
+          </figure>
+          <figure class="cert">
+            <div class="cert-frame"><img src="assets/certificates/certificate-03.jpg" alt="Certificate 3" loading="lazy" onerror="this.parentElement.classList.add('missing')" /></div>
+            <figcaption><p class="meta">Issuer · Year</p><h3>Certificate title 3</h3></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tour">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Itinerary</p>
+          <h2>Cebu educational tour</h2>
+          <p class="muted">The tour provided direct exposure to Cebu’s technology sector and to public science education. Each stop is summarized from the briefing received on site and from the organizations’ published descriptions, written in a formal academic register.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="visit">
+            <div>
+              <div class="visit-no">01</div>
+              <p class="meta">First company</p>
+            </div>
+            <div>
+              <h3>Mata Technologies Inc.</h3>
+              <p>Mata Technologies Inc. is a Cebu-based studio specializing in immersive visualization. The name is taken from the Filipino word <em>mata</em>, “eyes.” The company produces 3D and 360° virtual tours, indoor and outdoor panoramic photography, aerial capture, virtual-reality destination maps, and Google Street View tours for real estate, tourism, hospitality, education, and related fields.</p>
+              <p class="muted">During the visit, the work was presented as a means of placing a viewer inside a subject—whether a property, a place, an animal, or even human anatomy—through navigable 360° and three-dimensional presentation. The professional lesson was that imaging, interaction, and careful production together shorten the distance between a physical site and a remote audience.</p>
+              <p class="muted">Office (published): Unit 203, Cardoc Building, Gen. Maxilom Avenue, Cebu City.</p>
+            </div>
+          </article>
+
+          <article class="visit">
+            <div>
+              <div class="visit-no">02</div>
+              <p class="meta">Second company</p>
+            </div>
+            <div>
+              <h3>Mariosoft Solutions</h3>
+              <p>Mariosoft Solutions is a values-driven software company serving entrepreneurs and operating teams. Its published vision is “Empowering every entrepreneur to achieve more.” The firm develops, deploys, and supports customizable, maintainable, and scalable business software, with emphasis on reliability, simplicity, and technical support after installation.</p>
+              <p class="muted">The visit clarified that technology work is not limited to writing programs. Mariosoft’s model joins product development with patient support so that small and growing enterprises can adopt systems without disrupting daily operations. Offices are listed in Lapu-Lapu City, Cagayan de Oro, and Pasig, reflecting a service footprint beyond a single studio.</p>
+            </div>
+          </article>
+
+          <article class="visit">
+            <div>
+              <div class="visit-no">03</div>
+              <p class="meta">Third company</p>
+            </div>
+            <div>
+              <h3>Cubeworks Technology Consulting and Solutions, Inc.</h3>
+              <p>Cubeworks is a Cebu-headquartered technology and engineering firm, founded in 2013, specializing in the Industrial Internet of Things (IIoT), industrial automation, software, systems integration, and artificial intelligence. Its platforms connect field equipment to operational dashboards used in water utilities, power and energy, manufacturing, and related industries.</p>
+              <p class="muted">Notable components include CubeIoT Edge for industrial connectivity, SynTag UNS for unified operational data, and applications such as AquanetAI (water-network monitoring), TXERA (transformer and electrical-network intelligence), and related monitoring products. The briefing illustrated how sensors, gateways, and AI analytics turn raw equipment signals into decisions about leaks, loading, maintenance, and efficiency.</p>
+            </div>
+          </article>
+
+          <article class="visit">
+            <div>
+              <div class="visit-no">04</div>
+              <p class="meta">Fourth company</p>
+            </div>
+            <div>
+              <h3>Sansan Global Development Center, Inc.</h3>
+              <p>Sansan Global Development Center, Inc. is the Cebu product-development hub of Sansan, Inc., a Japanese company whose mission is “Turning encounters into innovation.” The Center opened in 2023 at 1 Nito Tower, Archbishop Reyes Avenue, Lahug, Cebu City. Engineers in Cebu collaborate with counterparts in Japan on products including Sansan, Bill One, Contract One, Eight, and Sansan Data Intelligence—AI transformation solutions for sales, invoicing, contracts, and business data.</p>
+              <p class="muted">The organization is not presented as an outsourcing unit. It is a product team expected to design, implement, test, and operate features for global users. The visit therefore offered a model of international software engineering: shared standards, careful communication, and ownership of quality beyond a single local client.</p>
+            </div>
+          </article>
+
+          <article class="visit">
+            <div>
+              <div class="visit-no">05</div>
+              <p class="meta">Fifth company</p>
+            </div>
+            <div>
+              <h3>Rivan IT Cebu</h3>
+              <p>Rivan IT Cebu is an information-technology training institute known for intensive, equipment-based instruction. Programs commonly include Cisco networking (CCNA and CCNP), IP telephony / VoIP, Windows and Linux systems, fiber optics, network topology, and cybersecurity fundamentals. Instruction is laboratory-centered: trainees configure and troubleshoot actual routers, switches, and related devices rather than observing slides alone.</p>
+              <p class="muted">Educational tours at the facility typically allow students to inspect how communication systems are assembled—how fiber carries data, how telephony is provisioned, and how network devices interconnect. The professional implication is that certification and laboratory discipline remain a direct path into operations, support, and infrastructure careers.</p>
+              <p class="muted">Facility (published): Rivan IT Building, Englis Street / V. Rama Avenue, Cebu City.</p>
+            </div>
+          </article>
+
+          <article class="visit">
+            <div>
+              <div class="visit-no">06</div>
+              <p class="meta">Science visit</p>
+            </div>
+            <div>
+              <h3>PAGASA Visayas Planetarium</h3>
+              <p>The PAGASA Visayas Planetarium is operated under the Philippine Atmospheric, Geophysical and Astronomical Services Administration of the Department of Science and Technology (DOST-PAGASA). It is located at the PAGASA Complex Station on Mactan Airport Road, Lapu-Lapu City. The digital dome, opened to the public in 2025, seats approximately one hundred visitors and presents the night sky, celestial motion, and related scientific concepts.</p>
+              <p class="muted">The visit placed information technology in a wider scientific setting. Weather services, astronomy education, and public outreach depend on instruments, software, and careful communication of evidence. The planetarium therefore completed the tour not as a commercial office, but as a reminder that technical skill also serves national scientific literacy.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="gallery">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Visual record</p>
+          <h2>Photographs from the tour</h2>
+          <p class="muted">The gallery is reserved for original photographs taken throughout the Cebu itinerary. When image files are added to the photographs folder using the prescribed filenames, they appear here automatically. Until then, each frame remains labeled by visit.</p>
+        </div>
+        <div class="gallery" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="reflection">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="kicker">Closing statement</p>
+          <h2>Reflection</h2>
+        </div>
+        <div class="card">
+          <p>The Cebu educational tour demonstrated that the information-technology profession in the Philippines is broader than a single classroom stack. Mata Technologies showed how visualization becomes a product. Mariosoft Solutions showed how software must remain usable and supported for entrepreneurs. Cubeworks showed industrial systems in which sensors and artificial intelligence affect water, power, and production. Sansan showed global product engineering conducted from Cebu to the same standard as a headquarters team. Rivan IT showed the laboratory discipline behind networks and cybersecurity. PAGASA showed science communication under a public mandate.</p>
+          <p>I leave the tour with a clearer professional direction: to keep building working software, to write and present work formally, and to remain attentive to the industries that will eventually employ that work. This website is submitted as the official portfolio of that experience.</p>
+          <p class="muted">Respectfully submitted,<br /><strong>Emmanuel Algar</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-row">
+      <p>© <span id="year">2026</span> Emmanuel Algar. Academic portfolio for the Cebu educational tour. All company descriptions are based on official publications and on-site observation, prepared for educational use.</p>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-label="Photograph preview">
+    <img id="lightbox-img" alt="" />
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
