@@ -517,6 +517,22 @@ function spaceObjects() {
   });
 }
 
+function countUp() {
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  setTimeout(() => {
+    document.querySelectorAll("[data-count]").forEach((el) => {
+      const end = +el.dataset.count, t0 = performance.now();
+      const step = (t) => {
+        const p = Math.min(1, (t - t0) / 1400);
+        el.textContent = Math.round(end * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(step);
+      };
+      el.textContent = 0;
+      requestAnimationFrame(step);
+    });
+  }, 900);
+}
+
 document.addEventListener("DOMContentLoaded", () => {
   renderPortrait();
   renderGallery();
@@ -525,6 +541,7 @@ document.addEventListener("DOMContentLoaded", () => {
   starfield();
   scrollReveal();
   spaceParallax();
+  countUp();
   spaceObjects();
   certLightbox();
   const year = document.getElementById("year");
